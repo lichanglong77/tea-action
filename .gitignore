@@ -64,3 +64,13 @@ research_out/run_all_ablation_v2.ps1
 research_out/run_all_eval.ps1
 research_out/run_all_stats.ps1
 research_out/run_baselines.ps1
+
+# 第四轮
+_upstream4/
+research_out/open_set/S2/
+research_out/open_set/S3/
+research_out/open_set/S6/
+research_out/open_set/*/eval/
+training/research/*.py.bak
+research_out/run_eval_v4.ps1
+research_out/run_eval_v4b.ps1
