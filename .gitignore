@@ -74,3 +74,6 @@ research_out/open_set/*/eval/
 training/research/*.py.bak
 research_out/run_eval_v4.ps1
 research_out/run_eval_v4b.ps1
+
+# 第四轮 LOCO 补充
+research_out/open_set/S4/
