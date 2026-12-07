@@ -77,3 +77,9 @@ research_out/run_eval_v4b.ps1
 
 # 第四轮 LOCO 补充
 research_out/open_set/S4/
+
+# --- 备份模型实验（2026-12-07）---
+# 外部域数据集 202.9 MB，不入库
+data/external/
+# val 预测批次原图（约 20 MB），仅保留曲线与混淆矩阵
+research_out/val_backup/**/*.jpg
