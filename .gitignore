@@ -53,7 +53,7 @@ _upstream/
 runs/
 yolov8n.pt
 *.zip
-data/models/tea_yolo.pt
+data/models/*.pt
 research_out/error/
 research_out/val_ablation/
 research_out/open_set_v1/
